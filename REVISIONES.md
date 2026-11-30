@@ -4,7 +4,7 @@ Registro de las rondas de revisión del experto: qué se pidió, qué se cambió
 
 | Ronda | Fecha | Solicitud | Cambios realizados | Commit |
 |---|---|---|---|---|
-| 0 · Versión inicial | 2026-11-29 | Construir el simulador según el GUION aprobado (decisiones D1–D9 con la recomendación) | Contexto, 8 temas con ejemplos resueltos y Tu turno, Práctica 1 (8), Práctica 2 (5), caso integrador (5 pasos), laboratorio HTTP con teléfono, cable, inspector, línea de tiempo y panel del servidor, explorador HTTP, FutureBuilder simulado, visor JSON → Dart; evaluador extendido (async/await, http, JSON, Uri, patrones) y servidor simulado | pendiente (commit inicial) |
+| 0 · Versión inicial | 2026-11-29 | Construir el simulador según el GUION aprobado (decisiones D1–D9 con la recomendación) | Contexto, 8 temas con ejemplos resueltos y Tu turno, Práctica 1 (8), Práctica 2 (5), caso integrador (5 pasos), laboratorio HTTP con teléfono, cable, inspector, línea de tiempo y panel del servidor, explorador HTTP, FutureBuilder simulado, visor JSON → Dart; evaluador extendido (async/await, http, JSON, Uri, patrones) y servidor simulado | `301ce39` |
 
 ## Puntos para la revisión del experto (ronda 0)
 
