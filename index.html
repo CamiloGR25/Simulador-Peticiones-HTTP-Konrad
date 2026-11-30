@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manejo de peticiones HTTP | Simulador Konrad Lorenz</title>
+    <meta name="description" content="GET, POST, PUT y DELETE con el paquete http de Dart y Flutter, contra un servidor simulado en el navegador." />
+    <meta name="theme-color" content="#2D0A44" />
+    <meta property="og:title" content="Manejo de peticiones HTTP | Simulador Konrad Lorenz" />
+    <meta property="og:description" content="GET, POST, PUT y DELETE con el paquete http de Dart y Flutter, contra un servidor simulado en el navegador." />
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem('konrad-sim-tema')
+        if (t) document.documentElement.setAttribute('data-theme', JSON.parse(t))
+        else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div id="root" class="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
