@@ -7,7 +7,7 @@ Enseña a conectar una app Flutter con un servidor usando el paquete `http` de D
 `factory fromJson` (patrones de mapa de Dart 3) y manejo de fallos. El estudiante **escribe y ejecuta Dart en el navegador**
 contra una **API REST simulada** y ve cada petición viajar del teléfono al servidor.
 
-- **Demo:** pendiente de publicar en Render (`https://simulador-peticiones-http-konrad.onrender.com`).
+- **Demo:** https://simulador-peticiones-http-konrad.onrender.com
 - **Stack:** React 19 + TypeScript + Vite, CodeMirror 6, evaluador de Dart propio y servidor simulado en el navegador. Sitio 100 % estático, sin backend.
 - **Versiones de referencia:** Dart 3.14, Flutter 3.50, paquete `http` 1.6.0.
 
